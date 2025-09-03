@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse 4 Pets</title>
+    
+    <!-- Font link  (ADLaM Display) & (Sora) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+    <!-- cdn of Daisy ui & Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <!-- Font Awesome link icon link-->
+    <script src="https://kit.fontawesome.com/ef4cd9f538.js" crossorigin="anonymous"></script>
+
+    <!-- Custom Style -->
+    
+    <!-- Navbar bg color rgba(255, 249, 244, 1) -->
+    <!-- btn color #FFDC26 -->
+    <!-- Browse By Categories card bg color #F9DF8A  + trending pet right card bg -->
+    <!-- Trending pet Production section bg color #FFF9F4 rgba match with navbar bg section rgba(255, 249, 244, 1)  -->
+    <!-- Everyday section left linear color from-[rgba(248, 204, 251, 1)] to-[rgba(172, 210, 253, 1)] -->
+    <!-- Everyday section right linear color from-[rgba(255, 249, 244, 1)] to-[rgba(249, 223, 138, 1)] -->
+    <!-- footer section bg color rgba(255, 220, 38, 0.5) -->
+
+    <style type="text/tailwindcss">
+    @theme {
+        --color-btn-primary: #FFDC26;
+        --color-browser-card: #F9DF8A;
+        --color-every-left-start:rgba(248, 204, 251, 1);
+        --color-every-left-end:rgba(172, 210, 253, 1);
+        --color-every-right-start:rgba(255, 249, 244, 1);
+        --color-every-right-end:rgba(249, 223, 138, 1);
+        --color-nav-bg: rgba(255, 249, 244, 1);
+        --color-footer-bg:rgba(255, 220, 38, 0.5);
+        --font-adlam:ADLaM Display, system-ui;
+        --font-sora: Sora, sans-serif;
+    }
+    /* Browse By Categories parent div custom style */
+    .card-1 { @apply
+        bg-browser-card px-10 py-10 space-y-4 w-56 text-center rounded-lg}
+        /* Browse By Categories img custom style */
+        .card-img{ @apply 
+            bg-white p-10 rounded-full w-full
+        }
+        /* Trending Pet Products parent div*/
+        .card-3{
+            @apply flex bg-white space-x-5 p-5 items-center rounded-xl
+        }
+        /* Trending Pet Products img */
+        .card-4{
+            @apply bg-every-right-start p-4 rounded-xl
+        }
+    </style>
+</head>
+<body class="font-sora">
+    <!-- Header Section  -->
+     <header>
+        <!-- navbar -->
+    <div class="bg-nav-bg">
+            <div class="w-9/12 lg:w-11/12 mx-auto">
+                  <div class="navbar justify-between ">
+  <div class="navbar-start ">
+    <img src="./assests/logo-header.png" alt="">
+    <a class="hidden lg:inline-block text-2xl font-normal pl-3">Browse<span class="text-[#FFDC26]">4</span>Pets</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>Find a Pet</a></li>
+      <li><a>Breeds</a></li>
+      <li><a>Contact us</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end space-x-4">
+   <!-- Dropdown div -->
+        <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Find a Pet</a></li>
+        <li><a>Item 1</a></li>
+        <li><a>Item 3</a></li>
+      </ul>
+    </div>
+    <!-- nav end div -->
+    <div class="hidden lg:flex justify-center items-center gap-4">
+    <a href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+    <a href=""><i class="fa-regular fa-bell"></i></a>
+    <a class="btn bg-transparent border-amber-400 text-slate-800 font-normal px-6 rounded-lg font-adlam hover:text-white hover:bg-gradient-to-bl from-rose-500 to-green-400">Login</a>
+    <a class="btn text-slate-800 bg-btn-primary rounded-lg font-adlam font-normal hover:text-lime-900 hover:bg-gradient-to-bl from-sky-500 to-green-400">Register</a>
+    </div>
+  </div>
+            </div>
+
+        </div>
+    </div>
+
+        <!-- Banner Section  -->
+    <div class="w-9/12 lg:w-11/12 mx-auto">
+    <!-- image div of Banner -->
+    <div class="relative top-60 lg:top-0 lg:left-64">
+        <img src="./assests/cat-big.png" alt="cat" class="mx-auto">
+    </div>
+    <!-- text div of Banner -->
+    <div class="absolute top-20 lg:top-28 lg:left-20 w-3/4 lg:w-2/6 space-y-8">
+        <h1 class="font-adlam text-xl font-semibold lg:text-6xl ">Pamper Your Pet, <br>
+        Because They Deserve <br>
+        the Bes</h1>
+        <p class="text-sm">Discover a world of treats, toys, and essentials handpicked for your furry friends. Shop now and make tails wag with joy!</p>
+        <button class="btn rounded-lg bg-btn-primary hover:text-white hover:bg-gradient-to-bl from-emerald-700 to-green-400">Find a pet</button>
+    </div>
+    </div>
+    </header>
+    <main>
+        <!-- Browse By Categories -->
+        <section class="space-y-2 mt-64 lg:mt-20">
+            <h1 class="text-3xl pl-20 py-20 font-adlam font-normal">Browse By Categories</h1>
+            <!-- card Parent -->
+            <div class="w-9/12 lg:w-11/12 mx-auto flex flex-wrap gap-20">
+               
+                <!-- Card- 1 -->
+                <div class="card-1 ">
+                    <img src="./assests/dog-cartoon.png" alt=""class="card-img" >
+                    <h6 class=" font-adlam font-normal">Dog</h6>
+                    <p class=""><small>3 Items</small></p>
+                </div>
+                <!-- Card- 2 -->
+                <div class="card-1">
+                    <img src="./assests/fish-cartoon.png" alt="" class="card-img">
+                    <h6 class="font-adlam font-normal">Fish</h6>
+                    <p class=""><small>4 Items</small></p>
+                </div>
+                <!-- Card- 3 -->
+                <div class="card-1">
+                    <img src="./assests/cat-cartoon.png" alt="" class="card-img">
+                    <h6 class=" font-adlam font-normal">Cat</h6>
+                    <p class=""><small>5 Items</small></p>
+                </div>
+                <!-- Card- 4 -->
+                <div class="card-1">
+                    <img src="./assests/bird-cartoon.png" alt="" class="card-img">
+                    <h6 class="font-adlam font-normal">Birds</h6>
+                    <p class=""><small>9 Items</small></p>
+                </div>
+                <!-- Card- 5 -->
+                <div class="card-1">
+                    <img src="./assests/mouse-cartoon.png" alt="" class="card-img">
+                    <h6 class="font-adlam font-normal">Small pet</h6>
+                    <p classl=""><small>2 Items</small></p>
+                </div>
+                <!-- Card- 6 -->
+                <div class="card-1">
+                    <img src="./assests/rabbit-cartoon.png" alt="" class="card-img">
+                    <h6 class=" font-adlam font-normal">Rabit</h6>
+                    <p class=""><small>3 Items</small></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Treading pet Production (section)-->
+        
+        <section class="bg-nav-bg mt-20 mb-10 w-full">
+            <h1 class="font-adlam text-4xl p-20">Trending Pet Products</h1>
+            <!-- parent div  -->
+
+            <div class="w-9/12 lg:w-11/12 mx-auto pb-10 grid grid-cols-1 lg:grid-cols-2 gap-y-6">
+                <!-- right card of div -->
+                <div class="bg-browser-card p-2 lg:w-8/12 rounded-xl relative">
+                    <!-- text div of trading pet -->
+                    <div class="absolute top-2 left-0 md:top-5 md:left-5 space-y-4">
+                    <h1 class="text-3xl font-adlam font-normal">T-Shirt For Dogs</h1>
+                    <p class="text-xl font-normal">Discover a world of treats, toys, and essentials handpicked for </p>
+                    <button class="btn border-none bg-white hover:text-white hover:bg-gradient-to-tr from-emerald-900 to-rose-500">Shop Now</button>
+                    </div>
+                    <!-- img div of trading pet -->
+                    <div class="relative bottom-0 left-52 md:left-80 md:-bottom-20">
+                        <img src="./assests/cute-pet-small.png" alt="">
+                    </div>
+                </div>
+                <!-- left card of div -->
+                <div class="grid grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-8">
+                    <!-- card - 1  -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/cat-cartoon.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-normal "><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium text-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 2 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/dog-cartoon.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-medium"><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium text-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 3 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/bird-cartoon.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-medium"><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="text-xl font-medium">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 4 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/rabbit-cartoon.png" alt=""  class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-medium"><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-mediumtext-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 5 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/fish-cartoon.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-medium"><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium text-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 6 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/dog-cartoon.png" alt=""  class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-medium"><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium">Pet bed</h6>
+                            <p class="text-xl font-medium">$39.99</p>
+                        </div>
+
+                    </div>
+                    <!-- card - 7 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/pet-couch.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p class="font-medium"><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium text-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 8 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/bird-cartoon.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium text-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                    <!-- card - 9 -->
+                    <div class="card-3">
+                        <!-- img div of left card -->
+                        <div>
+                            <img src="./assests/cat-cartoon.png" alt="" class="card-4">
+                        </div>
+                        <!-- text div of left card -->
+                        <div>
+                            <p><i class="fa-regular fa-star text-amber-300"></i>4.5</p>
+                            <h6 class="font-medium text-xl">Pet bed</h6>
+                            <p class="font-medium text-xl">$39.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
