@@ -107,8 +107,8 @@
         <!-- Banner Section  -->
     <div class="w-9/12 lg:w-11/12 mx-auto">
     <!-- image div of Banner -->
-    <div class="relative top-60 lg:top-0 lg:left-64">
-        <img src="./assests/cat-big.png" alt="cat" class="mx-auto">
+    <div class="relative top-60 lg:top-0 lg:left-48">
+        <img src="./assests/cat-big.png" alt="cat" class="mx-auto border">
     </div>
     <!-- text div of Banner -->
     <div class="absolute top-20 lg:top-28 lg:left-20 w-3/4 lg:w-2/6 space-y-8">
@@ -174,15 +174,15 @@
 
             <div class="w-9/12 lg:w-11/12 mx-auto pb-10 flex flex-col lg:flex-row gap-y-6 gap-20">
                 <!-- left card of div -->
-                <div class="bg-browser-card p-2 w-4/12 rounded-xl relative">
+                <div class="bg-browser-card p-2 w-full lg:w-4/12 rounded-xl relative h-[400px] px-2">
                     <!-- text div of trading pet -->
-                    <div class="absolute top-2 left-0 md:top-5 md:left-5 space-y-4">
+                    <div class="absolute top-4 left-0 md:top-5 md:left-5 space-y-4">
                     <h1 class="text-3xl font-adlam font-normal">T-Shirt For Dogs</h1>
                     <p class="text-xl font-normal">Discover a world of treats, toys, and essentials handpicked for </p>
                     <button class="btn border-none bg-white hover:text-white hover:bg-gradient-to-tr from-emerald-900 to-rose-500">Shop Now</button>
                     </div>
                     <!-- img div of trading pet -->
-                    <div class="relative bottom-0 left-52 md:left-70 md:-bottom-20">
+                    <div class="relative -bottom-20 left-14 md:left-80 lg:left-60 md:-bottom-20 lg:w-full">
                         <img src="./assests/cute-pet-small.png" alt="">
                     </div>
                 </div>
@@ -345,6 +345,81 @@
 
 
         </section>
+
+        <!-- custom section vaccine-->
+        <section class="bg-gradient-to-tr from-orange-200 to-sky-300  p-20 rounded-3xl border">
+            <div class="space-y-10 w-9/12 lg:w-10/12 mx-auto border-b pb-10 p-3 rounded-3xl">
+            <h3 class="text-4xl font-adlam italic font-semibold underline hover:bg-gradient-to-tr from-sky-400 to-purple-400">Most Asked Question About <span>PET</span></h3>
+            <!-- Ask Question -->
+            <div class="">
+<div class="collapse collapse-arrow bg-base-100 border border-blue-400">
+  <input type="radio" name="my-accordion-2" checked="checked" />
+  <div class="collapse-title font-semibold bg-red-300">Why need to do vaccinate your pet?</div>
+  <div class="collapse-content text-sm bg-lime-200">You should vaccinate your pet to protect them from dangerous, potentially fatal infectious diseases like parvovirus, distemper, and rabies. Vaccinations also safeguard other animals, prevent the spread of diseases to humans (like leptospirosis), and are often required for travel and boarding. The benefits of vaccination, which stimulates the body to create disease-fighting antibodies, significantly outweigh the small risks of a minor injection reaction, like soreness or a small bump. </div>
+</div>
+<div class="collapse collapse-arrow bg-base-100 border border-base-300">
+  <input type="radio" name="my-accordion-2" />
+  <div class="collapse-title font-semibold bg-red-300">What should I do when cat bite me?</div>
+  <div class="collapse-content text-sm bg-blue-200">If a cat bites you, immediately wash the wound with soap and water, apply an antiseptic if available, and cover it with a clean bandage. Seek medical attention promptly, especially for deep bites or if you don't know the cat's vaccination status, as cat bites can cause serious infection. Keep the wound clean and monitor it for signs of infection like redness, swelling, warmth, or fever, and see a doctor again if these appear. </div>
+</div>
+<div class="collapse collapse-arrow bg-base-100 border border-base-300">
+  <input type="radio" name="my-accordion-2" />
+  <div class="collapse-title font-semibold hover: bg-red-300">How to take care of your pet?</div>
+  <div class="collapse-content text-sm bg-green-200">To care for a pet, provide essential daily care including nutritious food, fresh water, and a safe, clean living space. Offer regular exercise and mental stimulation, and ensure routine veterinary visits for vaccinations and health checks. Grooming, affection, and quality time are also crucial for a pet's overall physical and mental well-being. </div>
+</div>
+            </div>
+            </div>
+
+        </section>
+
+        <!-- comments- section / customer review section -->
+        <section class="bg-nav-bg w-9/12 mx-auto lg:w-10/12 h-[500px] rounded-3xl border relative top-64">
+            <!-- img div -->
+            <div class=" relative lg:top-8 lg:left-28 left-48 w-3/12">
+                <img src="./assests/cute-pet-mid.png" alt="">
+            </div>
+            <!-- Text div -->
+            <div class="relative left-5 lg:pl-32 lg:left-96 lg:bottom-80 space-y-8">
+                <h3 class="font-adlam text-2xl lg:text-4xl font-normal">Get Pawsome News!</h3>
+                <p class="text-xl lg:text-2xl ">Exclusive training tips, ticks, product deals and more.</p>
+                <input type="email" name="" id="" placeholder="Enter your email" class="bg-white w-5/12 h-14 lg:h-20 rounded-2xl pl-8 border-none"> <br>
+                <button class="btn bg-btn-primary rounded-lg">Subscribe</button>
+            </div>
+        </section>
     </main>
+    <!-- footer -->
+    <footer class="bg-footer-bg mt-10 mb-10 pt-80 pb-40">
+        <!-- parent div -->
+        <div class="w-9/12 mx-auto lg:w-10/12 flex flex-col lg:flex-row lg:justify-between lg:items-center">
+        <!-- left div -->
+            <div class="w-3/12">
+                <!-- logo & text -->
+                <div class="flex items-center space-x-4">
+                    <img src="./assests/logo-footer.png" alt="">
+                    <h5 class="text-2xl">Browse<span class="text-amber-300">4</span>Pets</h5>
+                </div>
+                <p class="pt-5">Discover a world of treats, toys, and essentials handpicked for your furry friends</p>
+            </div>
+            <!-- center div -->
+            <div class="font-medium pt-8">
+                <ul class="space-y-2 ">
+                    <li><a href="">Find a pet</a></li>
+                    <li><a href="">Breeds</a></li>
+                    <li><a href="">Contact us</a></li>
+                </ul>
+            </div>
+            <!-- end div -->
+            <div class="pt-16 pr-5">
+                <h6 class="text-xl pb-2">Follow Us</h6>
+                <!-- link div -->
+                <div class="space-x-2">
+                    <a href="facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
